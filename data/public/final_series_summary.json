@@ -1,0 +1,49 @@
+{
+  "event": "The International 2026",
+  "series": "Grand Final",
+  "evaluated_at_utc": "2026-08-23T17:11:35.320Z",
+  "best_of": 5,
+  "maps_played": 5,
+  "result": {
+    "winner": "Team Spirit",
+    "runner_up": "Team Vision",
+    "score": "3-2"
+  },
+  "draft_completeness": {
+    "complete_maps": 5,
+    "actions_per_map": 24
+  },
+  "focus_pool_review": {
+    "heroes": [
+      "Treant Protector",
+      "Earth Spirit",
+      "Keeper of the Light",
+      "Lone Druid"
+    ],
+    "hero_map_opportunities": 20,
+    "hero_map_presence": 16,
+    "interpretation": "retrospective strategic-pool overlap, not exact BP accuracy"
+  },
+  "exact_action_review": {
+    "team_vision_first_phase_bans": {
+      "hits": 3,
+      "evaluated_actions": 18,
+      "maps_with_at_least_one_hit": 3
+    },
+    "team_spirit_first_phase_bans": {
+      "hits": 4,
+      "evaluated_actions": 17,
+      "maps_with_at_least_one_hit": 2
+    },
+    "team_vision_first_pick": {
+      "hits": 1,
+      "maps": 5
+    },
+    "team_spirit_first_pick": {
+      "hits": 1,
+      "maps": 5
+    }
+  },
+  "release_state": "research_only"
+}
+

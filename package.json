@@ -1,0 +1,27 @@
+{
+  "name": "ti2026-dota2-analytics",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Public-safe, research-only Dota 2 TI 2026 analytics postmortem and validation pipeline",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node scripts/public/collect.mjs",
+    "quality": "node scripts/public/quality-audit.mjs",
+    "gates": "node scripts/public/release-gates.mjs reports/public_summary.json",
+    "boundary": "node scripts/public/public-release-gate.mjs",
+    "test": "node --test tests/public/*.test.mjs",
+    "check": "npm run test && npm run gates && npm run boundary"
+  },
+  "keywords": [
+    "dota2",
+    "the-international",
+    "sports-analytics",
+    "machine-learning",
+    "data-governance"
+  ],
+  "license": "MIT"
+}
+

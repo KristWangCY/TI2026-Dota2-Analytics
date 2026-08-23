@@ -1,0 +1,36 @@
+{
+  "version": "public-1.0",
+  "release_state": "research_only",
+  "time_policy": {
+    "split": "strict_chronological",
+    "feature_effective_at_must_be_lte_prediction_at": true,
+    "final_series_reserved_for_post_event_evaluation": true
+  },
+  "allowed_pre_match_feature_groups": [
+    "historical_elo",
+    "recent_form_before_cutoff",
+    "roster_continuity_before_cutoff",
+    "opponent_strength_before_cutoff",
+    "patch_metadata_known_before_cutoff",
+    "historical_draft_tendencies_before_cutoff"
+  ],
+  "forbidden_feature_groups": [
+    "target_match_result",
+    "target_match_duration",
+    "target_series_score",
+    "future_patch_information",
+    "post_event_rank",
+    "target_match_draft_in_pre_match_model"
+  ],
+  "public_output_policy": {
+    "allow_aggregate_backtest_metrics": true,
+    "allow_actual_results": true,
+    "allow_aggregate_bp_hit_counts": true,
+    "allow_match_probabilities": false,
+    "allow_championship_probabilities": false,
+    "allow_team_rankings": false,
+    "allow_betting_advice": false,
+    "allow_player_identifiers": false,
+    "allow_agent_transcripts": false
+  }
+}

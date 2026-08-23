@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "as_of_utc": "2026-08-23T17:11:35.320Z",
+  "research_window": {
+    "start": "2026-04-07",
+    "end": "2026-08-14"
+  },
+  "coverage": {
+    "target_maps": 1054,
+    "ti_maps": 147,
+    "frozen_v1_maps": 966,
+    "live_v2_maps": 88,
+    "complete_bp_maps": 1051,
+    "historical_incomplete_bp_maps": 3
+  },
+  "quality": {
+    "duplicate_match_ids": 0,
+    "incomplete_player_coverage": 0,
+    "source_conflicts": 0,
+    "future_rows": 0,
+    "hash_mismatches": 0,
+    "reviewed_duration_outliers": 6,
+    "status": "pass_with_reviewed_warnings"
+  },
+  "holdout": {
+    "name": "live_v2",
+    "maps": 88
+  },
+  "models": {
+    "elo": {
+      "log_loss": 0.6772933,
+      "brier": 0.2418611,
+      "accuracy": 0.60227,
+      "roc_auc": 0.60465,
+      "expected_calibration_error": 0.06468,
+      "role": "registered_baseline"
+    },
+    "v3_pre_match": {
+      "log_loss": 0.682979,
+      "brier": 0.2448203,
+      "roc_auc": 0.5845,
+      "gate": "reject_vs_elo"
+    },
+    "post_draft": {
+      "log_loss": 0.710284,
+      "brier": 0.2583292,
+      "roc_auc": 0.49974,
+      "gate": "reject_no_incremental_value"
+    }
+  },
+  "release_controls": {
+    "data_quality": "pass",
+    "temporal_integrity": "pass",
+    "baseline_value": "reject",
+    "calibration": "reject",
+    "draft_incremental_value": "reject",
+    "owner_publication_boundary": "pass_public_safe_research_only"
+  },
+  "final_result": {
+    "winner": "Team Spirit",
+    "runner_up": "Team Vision",
+    "score": "3-2"
+  },
+  "bp_review": {
+    "focus_pool_hero_map_presence": 16,
+    "focus_pool_hero_map_opportunities": 20,
+    "exact_first_phase_ban_hits": {
+      "Team Vision": "3/18",
+      "Team Spirit": "4/17"
+    },
+    "exact_first_pick_hits": {
+      "Team Vision": "1/5",
+      "Team Spirit": "1/5"
+    },
+    "interpretation": "Strategic-pool overlap was useful; exact action and order prediction remained weak."
+  },
+  "release_state": "research_only"
+}
